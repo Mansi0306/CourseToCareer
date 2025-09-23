@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCompass - Find Your Profession</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: rgba(0, 51, 102, 0.8), rgba(76, 140, 140, 0.8), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c') no-repeat center center/cover;">
+
+    <main class="page-container">
+        <div class="form-card">
+            <h2>What do you want to become?</h2>
+            <form id="professionForm">
+                <div class="form-group">
+                    <label for="professionInput">Search for a profession:</label>
+                    <div class="searchable-dropdown">
+                        <input type="text" id="professionInput" placeholder="e.g., Engineer, Doctor, Designer..." autocomplete="off">
+                        <ul id="professionList" class="dropdown-list">
+                            </ul>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="unsureCheckbox">
+                    <label for="unsureCheckbox">I don't know what I should do</label>
+                </div>
+                
+                <button type="submit" class="cta-button">Next</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="professions.js"></script>
+
+</body>
+</html>
